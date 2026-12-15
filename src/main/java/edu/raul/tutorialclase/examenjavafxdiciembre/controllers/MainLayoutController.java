@@ -27,4 +27,7 @@ public class MainLayoutController {
     private void initialize(){
         Sesion.setDisable(true);
     }
+
+    @FXML
+    public void Habilitar(){Sesion.setDisable(false);}
 }

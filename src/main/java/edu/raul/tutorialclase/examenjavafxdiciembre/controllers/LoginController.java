@@ -2,6 +2,7 @@ package edu.raul.tutorialclase.examenjavafxdiciembre.controllers;
 
 import edu.raul.tutorialclase.examenjavafxdiciembre.navigation.NavigationAware;
 import edu.raul.tutorialclase.examenjavafxdiciembre.navigation.NavigationManager;
+import edu.raul.tutorialclase.examenjavafxdiciembre.controllers.MainLayoutController;
 import edu.raul.tutorialclase.examenjavafxdiciembre.navigation.ViewType;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -23,7 +24,7 @@ public class LoginController implements NavigationAware {
     }
 
     @FXML
-    public TextField txtNombre;
+    private TextField txtNombre;
 
     @FXML
     private TextField txtPassword;

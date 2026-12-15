@@ -5,6 +5,7 @@ import edu.raul.tutorialclase.examenjavafxdiciembre.navigation.NavigationManager
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.control.Label;
+import javafx.scene.control.TextField;
 
 import java.net.URL;
 import java.util.Objects;
@@ -19,9 +20,6 @@ public class BienvenidaController implements NavigationAware {
 
     @FXML
     private Label saludo;
-
-    @FXML
-    private
 
     @FXML
     private void initialize(){

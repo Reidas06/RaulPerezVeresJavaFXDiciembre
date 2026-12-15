@@ -3,6 +3,7 @@ package edu.raul.tutorialclase.examenjavafxdiciembre.controllers;
 import edu.raul.tutorialclase.examenjavafxdiciembre.navigation.NavigationAware;
 import edu.raul.tutorialclase.examenjavafxdiciembre.navigation.NavigationManager;
 import javafx.fxml.FXML;
+import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
 
 import java.util.Objects;
@@ -22,9 +23,14 @@ public class LoginController implements NavigationAware {
     private TextField txtPassword;
 
     @FXML
-    private void comprobarAcceso(){
-        if (){
+    private Button Acceso;
 
+    @FXML
+    private void comprobarAcceso(){
+        if (txtNombre.getText().equals("Raul")){
+            if (txtPassword.getText().equals("1234")){
+
+            }
         }
     }
 

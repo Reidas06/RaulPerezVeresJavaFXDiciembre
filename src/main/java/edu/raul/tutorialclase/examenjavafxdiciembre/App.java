@@ -2,6 +2,7 @@ package edu.raul.tutorialclase.examenjavafxdiciembre;
 
 import edu.raul.tutorialclase.examenjavafxdiciembre.controllers.MainLayoutController;
 import edu.raul.tutorialclase.examenjavafxdiciembre.navigation.NavigationManager;
+import edu.raul.tutorialclase.examenjavafxdiciembre.navigation.ViewType;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
@@ -27,6 +28,8 @@ public class App extends Application {
 
         MainLayoutController controladorMenu = loader.getController();
         controladorMenu.setNavigationManager(navigationManager);
+
+        navigationManager.navegarA(ViewType.VISTA_LOGIN);
 
         Scene scene = new Scene(layoutPrincipal, 720, 640);
         stage.setTitle("Portal de Acceso");

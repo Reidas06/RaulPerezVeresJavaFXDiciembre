@@ -6,6 +6,7 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
+<?import javafx.geometry.Insets?>
 <BorderPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
             fx:controller="edu.raul.tutorialclase.examenjavafxdiciembre.controllers.MainLayoutController"
@@ -13,14 +14,20 @@
 
         <top>
             <VBox>
-
             </VBox>
-            <HBox spacing="8" style="-fx-background-color: gray">
+            <HBox spacing="8" style="-fx-background-color: gray" alignment="CENTER">
+                <padding>
+                    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                </padding>
+                <Label text="Portal de Acceso"/>
                 <Button fx:id="Sesion" text="Cerrar Sesión" onAction="#CerarrSesion"/>
             </HBox>
         </top>
         <bottom>
             <HBox spacing="8" style="-fx-background-color: gray">
+                <padding>
+                    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                </padding>
                 <Label text="Pie de página"/>
             </HBox>
         </bottom>

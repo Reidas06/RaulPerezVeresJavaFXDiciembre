@@ -16,12 +16,9 @@ public class BienvenidaController implements NavigationAware {
         this.navigationManager = Objects.requireNonNull(manager);
     }
 
-    FXMLLoader loader = new FXMLLoader();
-
     @FXML
     private Label saludo;
 
-    MainLayoutController controladorSesion =
 
 
 }

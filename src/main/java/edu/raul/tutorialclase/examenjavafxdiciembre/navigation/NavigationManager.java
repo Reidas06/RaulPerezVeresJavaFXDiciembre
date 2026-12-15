@@ -29,7 +29,7 @@ public class NavigationManager {
 
         Object controlador = loader.getController();
         if (controlador instanceof NavigationAware){
-
+            ((NavigationAware) controlador).setNavigationManager(this);
         }
 
         layoutPrincipal.setCenter(nuevaVista);

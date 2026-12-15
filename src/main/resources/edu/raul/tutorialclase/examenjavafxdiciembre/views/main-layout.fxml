@@ -6,9 +6,23 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
+<BorderPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
             fx:controller="edu.raul.tutorialclase.examenjavafxdiciembre.controllers.MainLayoutController"
             prefHeight="400.0" prefWidth="600.0">
 
-</AnchorPane>
+        <top>
+            <VBox>
+
+            </VBox>
+            <HBox spacing="8" style="-fx-background-color: gray">
+                <Button fx:id="Sesion" text="Cerrar Sesión" onAction="#CerarrSesion"/>
+            </HBox>
+        </top>
+        <bottom>
+            <HBox spacing="8" style="-fx-background-color: gray">
+                <Label text="Pie de página"/>
+            </HBox>
+        </bottom>
+
+</BorderPane>

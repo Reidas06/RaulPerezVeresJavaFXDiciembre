@@ -6,6 +6,7 @@ import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.control.Label;
 
+import java.net.URL;
 import java.util.Objects;
 
 public class BienvenidaController implements NavigationAware {
@@ -19,6 +20,8 @@ public class BienvenidaController implements NavigationAware {
     @FXML
     private Label saludo;
 
+    @FXML
+    private void initialize(){
 
-
+    }
 }

@@ -22,6 +22,8 @@
     <Label text="Contrasinal"/>
     <TextField fx:id="txtPassword"/>
 
-    <Button fx:id="Acceso" text="Acceder"/>
+    <Button fx:id="Acceso" text="Acceder" onAction="#comprobarAcceso"/>
+
+    <Label fx:id="mensaje"/>
 
 </VBox>

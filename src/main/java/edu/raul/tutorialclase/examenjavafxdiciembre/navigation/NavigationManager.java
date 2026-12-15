@@ -18,6 +18,10 @@ public class NavigationManager {
     public void navegarA(ViewType destino){
         URL ubicacion = NavigationManager.class.getResource(destino.getRutaFXML());
 
+        if (ubicacion == null){
+            throw new RuntimeException("No se encontro el archivo: " + destino.getRutaFXML());
+        }
+
         FXMLLoader loader = new FXMLLoader(ubicacion);
         final Parent nuevaVista;
 

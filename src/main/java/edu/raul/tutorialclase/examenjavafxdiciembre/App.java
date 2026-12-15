@@ -28,7 +28,7 @@ public class App extends Application {
         MainLayoutController controladorMenu = loader.getController();
         controladorMenu.setNavigationManager(navigationManager);
 
-        Scene scene = new Scene(layoutPrincipal, 320, 240);
+        Scene scene = new Scene(layoutPrincipal, 720, 640);
         stage.setTitle("Portal de Acceso");
         stage.setScene(scene);
         stage.show();

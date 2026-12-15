@@ -15,9 +15,16 @@ public class MainLayoutController {
     }
 
     @FXML
-    private void CerarrSesion(){navigationManager.navegarA(ViewType.VISTA_LOGIN);}
-
-    @FXML
     public Button Sesion;
 
+    @FXML
+    private void CerarrSesion(){
+        navigationManager.navegarA(ViewType.VISTA_LOGIN);
+        Sesion.setDisable(true);
+    }
+
+    @FXML
+    private void initialize(){
+        Sesion.setDisable(true);
+    }
 }

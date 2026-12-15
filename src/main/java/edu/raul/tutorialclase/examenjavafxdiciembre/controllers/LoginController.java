@@ -17,25 +17,13 @@ import java.util.Objects;
 public class LoginController implements NavigationAware {
     private NavigationManager navigationManager;
 
-    URL ubicacion = LoginController.class.getResource("/edu/raul/tutorialclase/examenjavafxdiciembre/views/main-layout.fxml");
-
-    FXMLLoader loader = new FXMLLoader(ubicacion);
-    BorderPane layoutPrincipal = loader.load();
-
-    public LoginController() throws IOException {
-        MainLayoutController controladorMenu = loader.getController();
-        controladorMenu.setNavigationManager(navigationManager);
-    }
-
-
     @Override
     public void setNavigationManager(NavigationManager manager) {
         this.navigationManager = Objects.requireNonNull(manager);
     }
 
-
     @FXML
-    private TextField txtNombre;
+    public TextField txtNombre;
 
     @FXML
     private TextField txtPassword;
@@ -51,7 +39,9 @@ public class LoginController implements NavigationAware {
         if (txtNombre.getText().equals("Raul")){
             if (txtPassword.getText().equals("1234")){
                 navigationManager.navegarA(ViewType.VISTA_BIENVENIDA);
-                layoutPrincipal;
+                // Aqui si fora capaz de declarar o controller seria
+                // Sesion.setDisable(false);
+                // saludo.setText("Bienvenido, " + txtNombre);
             } else {
                 mensaje.setText("Nombre ou contrasinal incorrecta");
             }

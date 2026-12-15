@@ -21,6 +21,9 @@ public class BienvenidaController implements NavigationAware {
     private Label saludo;
 
     @FXML
+    private
+
+    @FXML
     private void initialize(){
 
     }
